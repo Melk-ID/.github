@@ -1,0 +1,29 @@
+name: Architecture or capability proposal
+description: Describe a problem and measurable acceptance criteria without exposing private data.
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and stakeholders
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, expected behavior and exclusions
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria, failure cases and evidence
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public information only
+      options:
+        - label: No confidential information, personal data, documents, credentials or exploit details are included.
+          required: true
